@@ -6,7 +6,6 @@ import {
   getOrder,
 } from "../controllers/order.controller";
 
-// 📦 Create order
 router.post("/", createOrder);
 
 // 📄 Get order details
